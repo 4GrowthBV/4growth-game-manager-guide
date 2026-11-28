@@ -3,14 +3,14 @@ type: Runbook
 title: "TK-04 Export users"
 description: "How to download an overview of all your users as an Excel file — and handle it with care."
 tags: [task-card, users, en]
-timestamp: 2026-08-30
+timestamp: 2026-11-28
 lifecycle: active
 ---
 
 # 📤 Task card TK-04 — Export users
 
 > **For game managers.** How to download an overview of all your users as an Excel file — and handle it with care.
-> **Status:** v1.0 · 30-08-2026 · part of the LearnStrike Knowledge Base · language: EN.
+> **Status:** v1.1 · 28-11-2026 · part of the LearnStrike Knowledge Base · language: EN.
 
 ---
 
@@ -50,6 +50,8 @@ lifecycle: active
 
 Progress and scores are *not* in here. For those you use the exports under Insights (TK-23): progress per campaign, survey answers and the full combined export.
 
+**Need all the data of one player?** Use the **Data takeout** on the user page (TK-01, step 7). Set the recipient to **Me** if you want to look into something yourself; by default the email goes to the player.
+
 **The export is also your route for removing tags.** To strip tags from a group of users, export the list, edit the tag column and import it back (TK-02, TK-05).
 
 ---
@@ -79,4 +81,4 @@ Open the file and compare the number of rows with the number of users in the Con
 
 ---
 
-*Basis: LearnStrike platform, as of April 2026 · button location verified by 4Growth on 30-08-2026 in the live environment. Related cards: TK-01 (manage a user), TK-02 (import), TK-05 (tags), TK-23 (insights and exports).*
+*Basis: LearnStrike platform, as of April 2026 · button location verified by 4Growth on 30-08-2026 in the live environment · reference to the Data takeout added on 28-11-2026. Related cards: TK-01 (manage a user), TK-02 (import), TK-05 (tags), TK-23 (insights and exports).*

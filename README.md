@@ -18,11 +18,11 @@ De assistent hoort te antwoorden uit de kaarten en het kaartnummer te noemen (bi
 
 | Map | Inhoud |
 |---|---|
-| `nl/taakkaarten/` | 26 taakkaarten en de wegwijzer, Nederlands |
+| `nl/taakkaarten/` | 28 taakkaarten en de wegwijzer, Nederlands |
 | `nl/basis/` | Platformoverzicht, rollen en rechten, begrippenlijst |
 | `nl/schrijven/` | Challenge-teksten schrijven |
-| `en/task-cards/` | 26 task cards and the guide, English |
-| `skills/` | Skills voor je AI-assistent (nu: microgame-maker) |
+| `en/task-cards/` | 28 task cards and the guide, English |
+| `skills/` | Skills voor je AI-assistent (nu: microgame-maker, tekst-audit en veilig-bulkwerk) |
 | `index.md` | Eén regel per pagina |
 | `log.md` | Wat is wanneer gewijzigd |
 | `AGENTS.md` | Spelregels voor AI-assistenten |

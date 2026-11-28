@@ -1,18 +1,18 @@
 ---
 type: Overview
 title: "Taakkaarten LearnStrike — lees dit eerst"
-description: "Zesentwintig kaarten die je stap voor stap door het Control Panel van LearnStrike leiden."
+description: "Achtentwintig kaarten die je stap voor stap door het Control Panel van LearnStrike leiden."
 tags: [wegwijzer, nl]
-timestamp: 2026-09-30
+timestamp: 2026-11-28
 lifecycle: active
 ---
 
 # 📚 Taakkaarten LearnStrike — lees dit eerst
 
-> **Voor game managers.** Zesentwintig kaarten die je stap voor stap door het Control Panel van LearnStrike leiden.
-> **Versie:** v1.1 · 30-09-2026 · 4Growth · contact: support@4growth.com
+> **Voor game managers.** Achtentwintig kaarten die je stap voor stap door het Control Panel van LearnStrike leiden.
+> **Versie:** v1.2 · 28-11-2026 · 4Growth · contact: support@4growth.com
 >
-> **Stand april 2026.** De kaarten beschrijven LearnStrike zoals het was in april 2026. Latere releases verwerken we stap voor stap. Twijfel je, mail support@4growth.com.
+> **Stand april 2026.** De kaarten beschrijven LearnStrike zoals het was in april 2026, tenzij een kaart een latere stand noemt. Latere releases verwerken we stap voor stap. Twijfel je, mail support@4growth.com.
 
 ---
 
@@ -43,6 +43,8 @@ Ben je nieuw in het Control Panel, loop dan deze vier door in deze volgorde. Daa
 
 Daarna heb je een campagne met een challenge, en kun je er modules in hangen: TK-09 (microgame), TK-10 (quiz), TK-11 (survey), TK-12 (questionnaire) en TK-25 (tekst en video). Wil je een interactieve video gebruiken, maak die dan eerst in HiHaHo met TK-26.
 
+Ga je live, test dan eerst als speler met TK-28: met een gewoon speleraccount, niet met een account met een beheerrol.
+
 ---
 
 ## Alle kaarten op een rij
@@ -61,7 +63,11 @@ TK-13 QR-code genereren · TK-14 toernooi opzetten · TK-15 leagues instellen ·
 
 ### Inzicht en inrichting
 
-TK-22 achievements & certificaten · TK-23 inzichten & exports · TK-24 onboarding, vaardigheden & profiel
+TK-22 achievements & certificaten · TK-23 inzichten & exports · TK-24 onboarding, vaardigheden & profiel · TK-27 organisatie onder een reseller aanmaken & nalopen
+
+### Testen
+
+TK-28 testen als speler vóór livegang
 
 ---
 

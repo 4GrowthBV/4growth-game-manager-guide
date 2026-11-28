@@ -32,6 +32,8 @@ Rollen gelden **per organisatie** (een persoon kan in organisatie A manager zijn
 | Organisaties aanmaken (klanten) | – | – | ✓ | ✓ |
 | Platformbeheer (alleen 4Growth) | – | – | – | ✓ |
 
+Let op bij "Spelen, leaderboard": een beheerder die geen lid is van de organisatie komt niet op een leaderboard. Test daarom met een gewoon speleraccount (TK-28).
+
 ## Praktisch
 
 - Nieuwe game manager? Uitnodigen met rol **Manager** (TK-03) of bij bestaande gebruiker de rol aanpassen (TK-01).

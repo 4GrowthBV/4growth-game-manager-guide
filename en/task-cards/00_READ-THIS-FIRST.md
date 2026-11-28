@@ -1,18 +1,18 @@
 ---
 type: Overview
 title: "LearnStrike task cards — read this first"
-description: "Twenty-six cards that walk you through the LearnStrike Control Panel, one job at a time."
+description: "Twenty-eight cards that walk you through the LearnStrike Control Panel, one job at a time."
 tags: [guide, en]
-timestamp: 2026-09-30
+timestamp: 2026-11-28
 lifecycle: active
 ---
 
 # 📚 LearnStrike task cards — read this first
 
-> **For game managers.** Twenty-six cards that walk you through the LearnStrike Control Panel, one job at a time.
-> **Version:** v1.1 · 30-09-2026 · 4Growth · contact: support@4growth.com
+> **For game managers.** Twenty-eight cards that walk you through the LearnStrike Control Panel, one job at a time.
+> **Version:** v1.2 · 28-11-2026 · 4Growth · contact: support@4growth.com
 >
-> **As of April 2026.** The cards describe LearnStrike as it was in April 2026. We are adding later releases step by step. In doubt? Email support@4growth.com.
+> **As of April 2026.** The cards describe LearnStrike as it was in April 2026, unless a card states a later date. We are adding later releases step by step. In doubt? Email support@4growth.com.
 
 ---
 
@@ -43,6 +43,8 @@ New to the Control Panel? Work through these four in this order. After that you 
 
 After that you have a campaign with a challenge, and you can add modules to it: TK-09 (micro game), TK-10 (quiz), TK-11 (survey), TK-12 (questionnaire) and TK-25 (text and video). Want to use an interactive video? Build it in HiHaHo first with TK-26.
 
+Going live? Test as a player first with TK-28: with an ordinary player account, not with an account that has a management role.
+
 ---
 
 ## All cards at a glance
@@ -61,7 +63,11 @@ TK-13 generate a QR code · TK-14 set up a tournament · TK-15 set up leagues ·
 
 **Insight and configuration**
 
-TK-22 achievements and certificates · TK-23 insights and exports · TK-24 onboarding, skills and profile
+TK-22 achievements and certificates · TK-23 insights and exports · TK-24 onboarding, skills and profile · TK-27 create and check an organisation under a reseller
+
+**Testing**
+
+TK-28 test as a player before go-live
 
 ---
 

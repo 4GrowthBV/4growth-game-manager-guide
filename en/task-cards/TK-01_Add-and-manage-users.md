@@ -3,14 +3,14 @@ type: Runbook
 title: "TK-01 Add & manage users"
 description: "How to create a user by hand, edit their details and manage 2FA — no technical knowledge needed."
 tags: [task-card, users, en]
-timestamp: 2026-08-30
+timestamp: 2026-11-28
 lifecycle: active
 ---
 
 # 👤 Task card TK-01 — Add & manage users
 
 > **For game managers.** How to create a user by hand, edit their details and manage 2FA — no technical knowledge needed.
-> **Status:** v1.0 · 30-08-2026 · part of the LearnStrike Knowledge Base · language: EN.
+> **Status:** v1.1 · 28-11-2026 · part of the LearnStrike Knowledge Base · language: EN.
 
 > ⚠️ **Heads-up:** this part of LearnStrike has changed since April 2026. This card is being updated. In doubt? Email support@4growth.com.
 
@@ -67,9 +67,16 @@ lifecycle: active
 
 6. From the user page you can view the **user data** and the **onboarding answers** (what the user filled in on the opening questions). Progress per campaign lives under **Insights** per user.
 
+**Requesting the data of one player (Data takeout):**
+
+7. On the user page, under **Data & privacy**, you export all data of this one user. The file is sent by email to the **Recipient**.
+   - **Mind the recipient.** By default it is set to **User**: the player then receives the email themselves. That is meant for an access request.
+   - Want to look into something yourself, for example a question about a score? Then set the recipient to **Me**.
+   - Read the file locally and delete it afterwards, including from your downloads folder and your mailbox. It contains personal data.
+
 **Deleting:**
 
-7. Delete a user with the delete button on that user. **Deleting is permanent** — there is no restore function for users.
+8. Delete a user with the delete button on that user. **Deleting is permanent** — there is no restore function for users.
 
 ---
 
@@ -80,6 +87,8 @@ lifecycle: active
 - **Manager role = admin access.** Only give it to colleagues who genuinely need to work in the Control Panel; they'll have to set up 2FA as well.
 - **Forgot the nickname?** If your organisation requires nicknames and the field is empty, the user can't play properly — fill it in straight away.
 - **Deleting can't be undone.** Not sure? Remove the tags first so the user no longer sees any content.
+- **Data takeout: look at the recipient first.** If you leave it on **User**, the player unexpectedly gets an email with all their data. Set it to **Me** if it is for your own investigation.
+- **Need a test account?** Create an ordinary player account, without a management role. An administrator who is not a member of the organisation does not count as a player (TK-28).
 
 ---
 
@@ -108,4 +117,4 @@ Open the user in the list: are the name, e-mail, language and tags right? Have t
 
 ---
 
-*Basis: LearnStrike platform, as of April 2026 · UI verified by 4Growth on 30-08-2026 in the live environment. Related cards: TK-02 (import), TK-03 (invite), TK-04 (export), TK-05 (tags).*
+*Basis: LearnStrike platform, as of April 2026 · UI verified by 4Growth on 30-08-2026 in the live environment · Data takeout added on 28-11-2026, established by 4Growth in November 2026 in the live environment. Related cards: TK-02 (import), TK-03 (invite), TK-04 (export), TK-05 (tags), TK-28 (testing as a player).*

@@ -6,7 +6,7 @@ You are helping a LearnStrike game manager. They are learning and development pr
 
 1. Read `index.md` first. It lists every page in one line.
 2. Open the card or cards that match the question and read them in full before answering.
-3. Use the language of the user: Dutch cards are in `nl/taakkaarten/`, English cards in `en/task-cards/`. The Dutch cards TK-01 to TK-26 and the English cards TK-01 to TK-26 cover the same jobs.
+3. Use the language of the user: Dutch cards are in `nl/taakkaarten/`, English cards in `en/task-cards/`. The Dutch cards TK-01 to TK-28 and the English cards TK-01 to TK-28 cover the same jobs.
 
 ## How to answer
 
@@ -26,6 +26,8 @@ You are helping a LearnStrike game manager. They are learning and development pr
 ## Skills
 
 `skills/` holds skills an assistant can load. Each skill has a `SKILL.md` with its own instructions. Read that file completely before using the skill.
+
+Some skills describe work an assistant carries out in the Control Panel itself. Do that only when the user asks for it and has given you access to their own browser session, and follow the brakes in the skill. Otherwise the rule above stands: describe what to do.
 
 ## Page format
 

@@ -3,14 +3,14 @@ type: Runbook
 title: "TK-22 Set up achievements & certificates"
 description: "How to decide which achievements players can earn (and what they are worth), and how certificates are awarded."
 tags: [task-card, insights, en]
-timestamp: 2026-08-30
+timestamp: 2026-11-28
 lifecycle: active
 ---
 
 # 🎯 Task card TK-22 — Set up achievements & certificates
 
 > **For game managers.** How to decide which achievements players can earn (and what they are worth), and how certificates are awarded.
-> **Status:** v1.0 · 30-08-2026 · part of the LearnStrike Knowledge Base · language: EN.
+> **Status:** v1.1 · 28-11-2026 · part of the LearnStrike Knowledge Base · language: EN.
 
 ---
 
@@ -68,6 +68,10 @@ lifecycle: active
 10. You land in **Organisation settings**. Choose **PDF templates**.
 11. This is where you design every PDF the platform issues — certificates, but also survey and questionnaire reports. Adjust texts and colours.
 12. Done: on completion the player gets a PDF certificate and can **download it or email it to themselves**.
+13. Good to know about the design:
+    - **The design counts at the moment of downloading.** The certificate is only generated when the player downloads it. If you change the template later, anyone who downloads after that gets the new design.
+    - **The checkbox does not work retroactively.** Anyone who completed the campaign before **Awards certificate** was ticked gets no certificate. So tick the box before the start.
+    - **A template belongs to one organisation.** You can only duplicate it within the same organisation; the images in the template belong to that one organisation too. If you work with several organisations, you move the design across per organisation. A new or copied organisation starts with the platform's default certificate (TK-27).
 
 ℹ️ **PDF templates is new functionality.** Walk through the design once from start to finish before you use it with a client, and look at the result as a player.
 
@@ -79,6 +83,8 @@ lifecycle: active
 - **Match the configuration to your run time.** Nobody can hit a 60-day streak in a three-week campaign — switch it off or lower the threshold.
 - **Don't give away secret achievements** in your communication — the surprise is exactly what makes them work.
 - **A certificate is a promise.** Only tick the box if the campaign genuinely assesses a completed learning achievement, and check the PDF design before go-live.
+- **Checkbox before the start, design can come later.** The box must be ticked before players complete the campaign. You can still improve the design until it is downloaded.
+- **Explain to players what the certificate belongs to.** A certificate belongs to one campaign, not to the result of a leaderboard.
 - **Organisation-wide first, then per campaign.** Set your general preferences at organisation level; use campaign level only for exceptions.
 - **Duplicating a campaign?** Check afterwards whether the achievement settings came along — that hasn't been established yet (TK-08).
 
@@ -92,6 +98,7 @@ lifecycle: active
 - [ ] Certificate checkbox deliberately on or off per campaign
 - [ ] PDF template for the certificate checked: texts and colours
 - [ ] Certificate viewed and emailed as a player
+- [ ] Several organisations: the design is in place in every organisation
 
 ---
 
@@ -109,4 +116,4 @@ Play with a test account: complete a challenge and check whether the achievement
 
 ---
 
-*Basis: LearnStrike platform, as of April 2026 · the location of the achievements button and the route to PDF templates verified by 4Growth on 30-08-2026 in the live environment. Related cards: TK-06 (campaign certificate checkbox), TK-08 (duplicating), TK-16 (battles), TK-23 (Achievements/Certificates export).*
+*Basis: LearnStrike platform, as of April 2026 · the location of the achievements button and the route to PDF templates verified by 4Growth on 30-08-2026 in the live environment · the moment at which design and checkbox count and moving the design across per organisation added on 28-11-2026, established by 4Growth in November 2026 in the live environment. Related cards: TK-06 (campaign certificate checkbox), TK-08 (duplicating), TK-16 (battles), TK-23 (Achievements/Certificates export), TK-27 (organisation under a reseller).*

@@ -3,14 +3,14 @@ type: Runbook
 title: "TK-25 Module Tekst & Video toevoegen"
 description: "Zo voeg je de drie eenvoudige moduletypen toe: Tekst, YouTube/Vimeo-video en Interactieve Video (HiHaHo) — zonder technische kennis."
 tags: [taakkaart, content, nl]
-timestamp: 2026-09-30
+timestamp: 2026-11-28
 lifecycle: active
 ---
 
 # 🎯 Taakkaart TK-25 — Module Tekst & Video toevoegen
 
 > **Voor game managers.** Zo voeg je de drie eenvoudige moduletypen toe: Tekst, YouTube/Vimeo-video en Interactieve Video (HiHaHo) — zonder technische kennis.
-> **Status:** v1.1 · 30-09-2026 · onderdeel LearnStrike Kennisbank · taal: NL.
+> **Status:** v1.2 · 28-11-2026 · onderdeel LearnStrike Kennisbank · taal: NL.
 
 ---
 
@@ -41,6 +41,8 @@ lifecycle: active
 3. Vul de **Content** in (verplicht, per taal): de tekst die de speler leest.
 4. Voeg optioneel een **afbeelding** bij de tekst toe.
 5. Wil je spelers een idee geven hoe lang ze bezig zijn? Zet de leestijd zelf tussen haakjes in de **titel** van de module, bijvoorbeeld "Waarom handhygiëne werkt (3 min)". Het platform kent geen apart veld voor leestijd en rekent die ook niet uit.
+6. Geeft de tekstmodule punten (score-factor boven 0)? Overweeg dan **Herspeelbaar** uit te zetten: een tekst opnieuw openen is geen prestatie. Toets eerst of de speler de tekst daarna nog kan teruglezen **[nog te toetsen]**.
+7. Plak je tekst uit Word, een mail of een webpagina? Geplakte tekst kan opmaak meenemen, zoals een achtergrondkleur. Plak als platte tekst (Ctrl+Shift+V, op een Mac Cmd+Shift+V) en maak de tekst daarna op in het Control Panel. Bekijk het resultaat als speler.
 
 **Type YouTube of Vimeo**
 
@@ -63,6 +65,8 @@ lifecycle: active
 ## ⭐ Gouden regels & veelgemaakte fouten
 
 - **Kort is krachtig.** Tekstmodules van 150–300 woorden werken het best; splits lange verhalen over meerdere modules of challenges.
+- **Tekst met punten? Overweeg Herspeelbaar uit.** Zie stap 6 bij Type Tekst.
+- **Plak als platte tekst.** Geplakte tekst kan opmaak meenemen, zoals een achtergrondkleur. Bekijk het resultaat als speler.
 - **Zet de leestijd in de titel.** Spelers haken minder snel af als ze vooraf weten dat iets twee minuten kost. Reken ruwweg 200 woorden per minuut.
 - **Tekst en video geven geen speelervaring** — gebruik ze als opmaat of duiding rond een game of quiz, niet als hele challenge.
 - **Test de video-URL altijd zelf** in een incognito-venster: privé- of regiogeblokkeerde video's zie jij mogelijk wél, de speler niet.
@@ -78,6 +82,8 @@ lifecycle: active
 - [ ] Algemene module-instellingen ingevuld (zie TK-09)
 - [ ] Tekst: content in alle talen + afbeelding waar zinvol
 - [ ] Tekst: leestijd in de titel gezet als de tekst wat langer is
+- [ ] Tekst: bij een module met punten bewust gekozen of Herspeelbaar aan of uit staat
+- [ ] Tekst: geplakt als platte tekst en als speler bekeken
 - [ ] Video: URL getest in incognito-venster
 - [ ] Interactieve video: juiste HiHaHo-video gekozen, gepubliceerd en interactie in HiHaHo af
 - [ ] Score-factor passend (laag) ingesteld
@@ -96,7 +102,8 @@ Open de module in de spelersomgeving (menu → **Bekijk app**). Tekst: leesbaar,
 | Punt | Hoe we het toetsen | Wie |
 |---|---|---|
 | Hoe snel een nieuwe HiHaHo-video in de lijst verschijnt, en of video's op "Alleen ik" worden overgeslagen | Testvideo's publiceren en na de synchronisatie vergelijken (zie TK-26) | 4Growth (ticket) |
+| Kan een speler een tekstmodule nog teruglezen als Herspeelbaar uit staat? | Met een speleraccount een tekstmodule afronden en opnieuw openen | 4Growth |
 
 ---
 
-*Grondslag: LearnStrike-platform, stand april 2026 · geverifieerd door 4Growth op 30-08-2026: er is geen leestijd-instelling in het platform, en de score-factor is een percentage van de standaardscore van 10.000 punten · aangevuld op 30-09-2026 met synchronisatie, publicatie en scoring via HiHaHo (bronnen: zie TK-26). Verwante kaarten: TK-26 (gamified video maken & beheren), TK-09 (algemene module-instellingen), TK-07 (challenge), TK-10 (quiz).*
+*Grondslag: LearnStrike-platform, stand april 2026 · geverifieerd door 4Growth op 30-08-2026: er is geen leestijd-instelling in het platform, en de score-factor is een percentage van de standaardscore van 10.000 punten · aangevuld op 30-09-2026 met synchronisatie, publicatie en scoring via HiHaHo (bronnen: zie TK-26) · herspeelbaar bij tekstmodules met punten en geplakte opmaak aangevuld op 28-11-2026, vastgesteld door 4Growth in november 2026 in de live omgeving. Verwante kaarten: TK-26 (gamified video maken & beheren), TK-09 (algemene module-instellingen), TK-07 (challenge), TK-10 (quiz).*

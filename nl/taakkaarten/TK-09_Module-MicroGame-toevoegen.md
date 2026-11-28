@@ -3,14 +3,14 @@ type: Runbook
 title: "TK-09 Module MicroGame toevoegen"
 description: "Zo voeg je een MicroGame-module toe aan een challenge en stel je de module-instellingen in — zonder technische kennis."
 tags: [taakkaart, content, nl]
-timestamp: 2026-08-30
+timestamp: 2026-11-28
 lifecycle: active
 ---
 
 # 🎯 Taakkaart TK-09 — Module MicroGame toevoegen
 
 > **Voor game managers.** Zo voeg je een MicroGame-module toe aan een challenge en stel je de module-instellingen in — zonder technische kennis.
-> **Status:** v1.0 · 30-08-2026 · onderdeel LearnStrike Kennisbank · taal: NL.
+> **Status:** v1.1 · 28-11-2026 · onderdeel LearnStrike Kennisbank · taal: NL.
 
 ---
 
@@ -40,7 +40,7 @@ lifecycle: active
 5. Stel de **algemene module-instellingen** in (gelden voor alle moduletypen):
    - **Factor** (score-factor): percentage van de basisscore van 10.000 punten, 0–500%. 100% = 10.000 punten, 200% = 20.000. Zo maak je zwaardere modules meer waard.
    - **Vaardigheden** (Skills): koppel één of meer vaardigheden — die voeden de skill-grafiek in het spelersprofiel.
-   - **Herspeelbaar** (Replayable): speler mag opnieuw spelen om zijn score te verbeteren.
+   - **Herspeelbaar** (Replayable): speler mag opnieuw spelen om zijn score te verbeteren. Per module telt de hoogste score. Bij een quiz werkt "één keer spelen" net anders voor een afgebroken poging: zie TK-10.
    - **Hervatbaar** (Resumable) + **Maximale hervattingsperiode** (1–365 dagen): speler mag later verder waar hij was gebleven.
 6. Richt het **beginscherm** en **eindscherm** in:
    - **Layout**: tekst **onder**, **links** of **rechts** van de afbeelding.
@@ -54,6 +54,7 @@ lifecycle: active
 ## ⭐ Gouden regels & veelgemaakte fouten
 
 - **Eerst de game, dan de module.** Controleer dat de microgame gevuld en getest is vóór je hem in een challenge hangt (zie taakkaarten Template Games).
+- **Houd de talen van de game gelijk.** Zet in het Engelse bestand van de game dezelfde inhoud als in het Nederlandse, ook als er alleen in het Nederlands wordt gespeeld. Staat er in één taal nog oude of voorbeeldinhoud, dan kunnen spelers die te zien krijgen.
 - **Score-factor bewust kiezen.** Houd het simpel: 100% als standaard, hoger alleen voor zwaardere of belangrijkere modules. Grote verschillen maken het scorebord onnavolgbaar.
 - **Herspeelbaar aan = Kolb-stap 5 (Repeat).** Zet dit standaard aan bij microgames, tenzij het een eenmalige toets is.
 - **Vaardigheden vergeten = lege skill-grafiek.** Koppel altijd minimaal één vaardigheid als je organisatie met skills werkt.
@@ -65,6 +66,7 @@ lifecycle: active
 ## ✅ Checklist
 
 - [ ] Juiste microgame gekozen (inhoud gecontroleerd en zelf getest)
+- [ ] Inhoud van de game in alle talen gelijk (geen oude of voorbeeldinhoud in een andere taal)
 - [ ] Naam + omschrijving in alle talen
 - [ ] Score-factor bewust ingesteld
 - [ ] Vaardigheden gekoppeld
@@ -81,4 +83,4 @@ Speel de module zelf door in de spelersomgeving (menu → **Bekijk app**) of via
 
 ---
 
-*Grondslag: LearnStrike-platform, stand april 2026. Verwante kaarten: TK-07 (challenge), TK-10 (quiz), TK-11 (survey), TK-12 (questionnaire), TK-25 (tekst & video), Template Games-taakkaarten (game-inhoud).*
+*Grondslag: LearnStrike-platform, stand april 2026 · de regel over gelijke talen aangevuld op 28-11-2026, vastgesteld door 4Growth in november 2026 in de live omgeving. Verwante kaarten: TK-07 (challenge), TK-10 (quiz), TK-11 (survey), TK-12 (questionnaire), TK-25 (tekst & video), Template Games-taakkaarten (game-inhoud).*

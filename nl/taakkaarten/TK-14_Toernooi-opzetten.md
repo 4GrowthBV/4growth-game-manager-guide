@@ -3,14 +3,14 @@ type: Runbook
 title: "TK-14 Toernooi opzetten"
 description: "Zo maak je van een campagne een toernooi met een vaste begin- en einddatum — voor een korte, intensieve competitie."
 tags: [taakkaart, spelvormen, nl]
-timestamp: 2026-08-30
+timestamp: 2026-11-28
 lifecycle: active
 ---
 
 # 🏆 Taakkaart TK-14 — Toernooi opzetten
 
 > **Voor game managers.** Zo maak je van een campagne een toernooi met een vaste begin- en einddatum — voor een korte, intensieve competitie.
-> **Status:** v1.0 · 30-08-2026 · onderdeel LearnStrike Kennisbank · taal: NL.
+> **Status:** v1.1 · 28-11-2026 · onderdeel LearnStrike Kennisbank · taal: NL.
 
 ---
 
@@ -46,6 +46,7 @@ lifecycle: active
    - De toernooistatus: **Gepland** (nog niet gestart), **Lopend** (bezig) of **Beëindigd** (afgelopen), met de looptijd.
    - Het scorebord met de tussenstand.
 8. Na de einddatum is de campagne **niet meer speelbaar** — spelers krijgen de melding *"Toernooi afgelopen"*. De resultaten en het scorebord blijven wél zichtbaar.
+   - **Uitzondering:** een quiz die een speler vóór het einde van het toernooi is begonnen, mag hij afmaken, en die telt mee. De eindstand kan dus tot kort na de eindtijd nog veranderen. Stel de uitslag pas daarna vast.
 
 ---
 
@@ -55,6 +56,8 @@ lifecycle: active
 - **Content wijzigen tijdens een lopend toernooi = oneerlijk.** Spelers die al gespeeld hebben, hadden andere inhoud. Zet alles klaar vóór de start.
 - **Combineer met een battle? Let op de periode.** Een battle gekoppeld aan een toernooicampagne moet volledig bínnen de toernooiperiode vallen — anders weigert het systeem de battle (TK-16).
 - **Extra leaderboard nodig?** Het campagne-scorebord toont deze campagne. Wil je een ranglijst over meerdere campagnes of gefilterd op labels, maak dan een apart leaderboard (TK-20).
+- **Let op de tijd bij een leaderboard.** In een Nederlandse omgeving rekent het Control Panel in Nederlandse tijd, maar de spelerspagina van een leaderboard toont de scoreperiode in UTC: in de winter een uur vroeger, in de zomer twee uur. Beperk de speeltijd daarom met de toernooimodus, en zet de scoreperiode van het leaderboard op hele dagen, met een uur (winter) of twee uur (zomer) erbij (TK-20, stap 4).
+- **Organisatie gekopieerd?** De toernooitijden komen mee met de campagne. Loop ze toch na, samen met de rest van de checklist in TK-27.
 - **De melding "Toernooi afgelopen" is per organisatie aan te passen** via Talen → Vertalingen (vertaalsleutel voor toernooi-einde).
 
 ---
@@ -66,6 +69,7 @@ lifecycle: active
 - [ ] Scorebord zichtbaar (Verberg scorebord uit)
 - [ ] Campagne gepubliceerd vóór de startdatum
 - [ ] Eventuele battles vallen binnen de toernooiperiode
+- [ ] Hoort er een leaderboard bij: scoreperiode op hele dagen gezet, met een uur (winter) of twee uur (zomer) erbij (TK-20)
 - [ ] Aankondiging naar spelers gepland (met einddatum erin!)
 
 ---
@@ -76,4 +80,4 @@ Bekijk de campagne in de spelersomgeving (menu → **Bekijk app**): zie je de TO
 
 ---
 
-*Grondslag: LearnStrike-platform, stand april 2026 · UI nog niet geverifieerd in live omgeving. Verwante kaarten: TK-06 (campagne), TK-08 (dupliceren), TK-15 (leagues), TK-16 (battle), TK-20 (leaderboard).*
+*Grondslag: LearnStrike-platform, stand april 2026 · UI nog niet geverifieerd in live omgeving · de lopende quiz bij het einde van het toernooi en de tijdweergave aangevuld op 28-11-2026, vastgesteld door 4Growth in november 2026 in de live omgeving. Verwante kaarten: TK-06 (campagne), TK-08 (dupliceren), TK-15 (leagues), TK-16 (battle), TK-20 (leaderboard), TK-27 (organisatie onder een reseller).*

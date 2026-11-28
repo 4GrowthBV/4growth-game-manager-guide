@@ -3,14 +3,14 @@ type: Runbook
 title: "TK-04 Gebruikers exporteren"
 description: "Zo download je een overzicht van alle gebruikers als Excel-bestand — en ga je daar zorgvuldig mee om."
 tags: [taakkaart, gebruikers, nl]
-timestamp: 2026-08-30
+timestamp: 2026-11-28
 lifecycle: active
 ---
 
 # 📤 Taakkaart TK-04 — Gebruikers exporteren
 
 > **Voor game managers.** Zo download je een overzicht van alle gebruikers als Excel-bestand — en ga je daar zorgvuldig mee om.
-> **Status:** v1.0 · 30-08-2026 · onderdeel LearnStrike Kennisbank · taal: NL.
+> **Status:** v1.1 · 28-11-2026 · onderdeel LearnStrike Kennisbank · taal: NL.
 
 ---
 
@@ -50,6 +50,8 @@ lifecycle: active
 
 **Voortgang en scores zitten hier níet in.** Daarvoor gebruik je de exports onder **Inzichten** (TK-23): voortgang per campagne, survey-antwoorden en de volledige totaalexport.
 
+**Alle gegevens van één speler nodig?** Gebruik dan de **Data takeout** op de gebruikerspagina (TK-01, stap 7). Zet de ontvanger op **Ik** als je zelf iets wilt uitzoeken; standaard gaat de mail naar de speler.
+
 **De export is ook je route om labels weg te halen.** Wil je bij een groep gebruikers labels verwijderen, dan exporteer je de lijst, past de labelkolom aan en importeert die terug (TK-02, TK-05).
 
 ---
@@ -79,4 +81,4 @@ Open het bestand en vergelijk het aantal rijen met het aantal gebruikers in het 
 
 ---
 
-*Grondslag: LearnStrike-platform, stand april 2026 · knoplocatie geverifieerd door 4Growth op 30-08-2026 in de live omgeving. Verwante kaarten: TK-01 (gebruiker beheren), TK-02 (importeren), TK-05 (labels), TK-23 (inzichten en exports).*
+*Grondslag: LearnStrike-platform, stand april 2026 · knoplocatie geverifieerd door 4Growth op 30-08-2026 in de live omgeving · verwijzing naar de Data takeout toegevoegd op 28-11-2026. Verwante kaarten: TK-01 (gebruiker beheren), TK-02 (importeren), TK-05 (labels), TK-23 (inzichten en exports).*

@@ -3,14 +3,14 @@ type: Runbook
 title: "TK-08 Campagne dupliceren of kopiëren"
 description: "Zo hergebruik je een bestaande campagne: als kopie binnen je eigen organisatie, of via een kopieerverzoek naar een andere organisatie."
 tags: [taakkaart, content, nl]
-timestamp: 2026-08-30
+timestamp: 2026-11-28
 lifecycle: active
 ---
 
 # 🎯 Taakkaart TK-08 — Campagne dupliceren of kopiëren
 
 > **Voor game managers.** Zo hergebruik je een bestaande campagne: als kopie binnen je eigen organisatie, of via een kopieerverzoek naar een andere organisatie.
-> **Status:** v1.0 · 30-08-2026 · onderdeel LearnStrike Kennisbank · taal: NL.
+> **Status:** v1.1 · 28-11-2026 · onderdeel LearnStrike Kennisbank · taal: NL.
 
 ---
 
@@ -25,7 +25,8 @@ lifecycle: active
 | **Waar** | Control Panel → **Campagnes** → open de campagne → **drie puntjes** rechts van de titel → **Dupliceer campagne** of **Kopieer campagne** |
 | **Wanneer inzetten** | Nieuwe editie van een bestaand traject; zelfde content voor een andere organisatie of subdomein |
 | **Wat je nodig hebt** | Bij kopiëren: het subdomein van de doelorganisatie (bijv. jouwbedrijf) |
-| **Wat er meekomt** | Alle instellingen van de campagne, inclusief gekoppelde vaardigheden (skills) |
+| **Wat er meekomt** | De campagne met alle instellingen (ook toernooitijden en het vinkje voor het certificaat), challenges, modules, gekoppelde vaardigheden (skills) en de koppeling naar de microgames. Bij kopiëren naar een andere organisatie komen ook de achievements mee; bij dupliceren is dat nog te toetsen (punt 1 onderaan) |
+| **Wat níet meekomt naar een andere organisatie** | **Labels** op de campagne · **leaderboards** · het **certificaatontwerp** · **daily challenges** · de instelling **Thema → Weergave** |
 | **Acceptatie** | Kopiëren gaat via een verzoek: de ontvangende organisatie **accepteert of weigert** (ook in bulk) |
 | **Microgames** | Optie: microgames waar de ontvanger geen toegang toe heeft **overslaan** |
 | **Rechten** | Rol Manager (of hoger), 2FA actief |
@@ -51,12 +52,16 @@ lifecycle: active
 4. Klik **Kopieerverzoek versturen** (Send copy request).
 5. **De ontvanger** ziet het verzoek in het Control Panel bij **Kopieerverzoeken** (Transfer requests) en kiest **accepteren** of **weigeren** — per verzoek of in bulk.
 6. Na acceptatie staat de campagne als kopie in de doelorganisatie; de ontvangende manager past hem daar aan en publiceert zelf.
+7. **Zet de labels opnieuw.** Labels op de campagne gaan niet mee naar een andere organisatie. Zonder label ziet iedereen in de doelorganisatie de campagne, ook wie niet tot de doelgroep hoort (TK-05, TK-06).
+8. Loop na wat buiten de campagne valt en dus niet meekomt: leaderboards (TK-20), het certificaatontwerp (TK-22), daily challenges (TK-17) en **Thema → Weergave** van de organisatie. De volledige checklist staat in TK-27.
 
 ---
 
 ## ⭐ Gouden regels & veelgemaakte fouten
 
 - **Een kopie is een momentopname.** Wijzig je later het origineel, dan verandert de kopie níet mee (en andersom).
+- **Zet alles goed vóór je kopieert.** Na het kopiëren moet je elke tekstwijziging in elke kopie apart doen. Bij tien organisaties is één tikfout tien keer werk.
+- **Veel kopieën? Controleer de eerste vóór je de rest maakt.** Wat in de eerste kopie ontbreekt, ontbreekt straks in alle (TK-27).
 - **Controleer het subdomein extra goed.** Een typefout betekent dat het verzoek bij de verkeerde of bij geen enkele organisatie terechtkomt.
 - **Loop de achievements na in de kopie.** Zolang punt 1 hieronder openstaat: controleer na het dupliceren zelf of de achievement-instellingen kloppen.
 - **Denk vooraf na over microgame-toegang.** Heeft de doelorganisatie niet dezelfde microgames, gebruik dan de optie ontbrekende microgames overslaan — en vul de gaten daarna handmatig.
@@ -73,6 +78,8 @@ lifecycle: active
 - [ ] Keuze gemaakt: ontbrekende microgames overslaan ja/nee
 - [ ] Ontvanger geïnformeerd over het verzoek
 - [ ] Na dupliceren: achievements en vaardigheden nagelopen in de kopie
+- [ ] Na kopiëren naar een andere organisatie: labels op de campagne opnieuw gezet
+- [ ] Na kopiëren naar een andere organisatie: leaderboards, certificaatontwerp, daily challenges en weergave nagelopen (TK-27)
 - [ ] Naam en teksten aangepast (geen "oude" verwijzingen)
 - [ ] Kopie zelf doorgespeeld vóór publicatie
 
@@ -95,4 +102,4 @@ Bij dupliceren: staat de kopie als Concept in je campagnelijst en klopt de inhou
 
 ---
 
-*Grondslag: LearnStrike-platform, stand april 2026 · UI en gedrag geverifieerd door 4Growth op 30-08-2026 in de live omgeving. Verwante kaarten: TK-06 (campagne aanmaken/publiceren), TK-07 (challenges), TK-09 (microgame-module), TK-22 (achievements).*
+*Grondslag: LearnStrike-platform, stand april 2026 · UI en gedrag geverifieerd door 4Growth op 30-08-2026 in de live omgeving · wat bij kopiëren naar een andere organisatie wel en niet meekomt aangevuld op 28-11-2026, vastgesteld door 4Growth in november 2026 in de live omgeving. Verwante kaarten: TK-06 (campagne aanmaken/publiceren), TK-07 (challenges), TK-09 (microgame-module), TK-22 (achievements), TK-27 (organisatie onder een reseller).*

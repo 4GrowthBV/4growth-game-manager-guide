@@ -2,6 +2,13 @@
 
 Wat is wanneer gewijzigd. Nieuwste bovenaan.
 
+## 2026-12-02
+
+- Hervatbaar (Resumable) rechtgezet, in het Nederlands en het Engels. De instelling bestaat alleen bij een Questionnaire.
+- TK-09: hervatbaar geschrapt uit de algemene module-instellingen en uit de checklist.
+- TK-12: hervatbaar toegevoegd aan de highlights, stap 2 en de checklist, met de hervattingsperiode (1–365 dagen, standaard 14).
+- Begrippenlijst: opmerking bij Herspeelbaar / Hervatbaar aangevuld.
+
 ## 2026-11-28
 
 - Praktijkervaring uit november 2026 verwerkt, in het Nederlands en het Engels.

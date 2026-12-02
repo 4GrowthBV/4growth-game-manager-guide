@@ -47,7 +47,7 @@ lifecycle: active
 | Toegang: Iedereen / Anonieme / Geregistreerde gebruikers | Everyone / Anonymous / Registered users | Campagne-toegang |
 | Score-factor | Factor | Bepaalt punten (basis 10.000) |
 | Drempel | Threshold | Slagingsdrempel quiz (%) |
-| Herspeelbaar / Hervatbaar | Replayable / Resumable | Module-opties |
+| Herspeelbaar / Hervatbaar | Replayable / Resumable | Module-opties (hervatbaar alleen bij Questionnaire) |
 | Onboarding (vraag → toegewezen label) | Onboarding (question → assigned tag) | Auto-labeling nieuwe gebruikers |
 | Take-aways / Handouts | Take aways / Handouts | Opgeslagen inzichten / downloads in profiel |
 | Schermvullend | Enable fullscreen mode | |

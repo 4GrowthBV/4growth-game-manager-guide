@@ -3,14 +3,14 @@ type: Runbook
 title: "TK-12 Add a Questionnaire module"
 description: "How to set up a questionnaire: a list of questions that results in a profile or outcome per player. This is the most complex module type — plan time for it."
 tags: [task-card, content, en]
-timestamp: 2026-08-30
+timestamp: 2026-12-02
 lifecycle: active
 ---
 
 # 🎯 Task card TK-12 — Add a Questionnaire module
 
 > **For game managers.** How to set up a questionnaire: a list of questions that results in a profile or outcome per player. This is the most complex module type — plan time for it.
-> **Status:** v1.0 · 30-08-2026 · part of the LearnStrike Knowledge Base · language: EN.
+> **Status:** v1.1 · 02-12-2026 · part of the LearnStrike Knowledge Base · language: EN.
 
 ---
 
@@ -33,6 +33,7 @@ lifecycle: active
 | **Scoring** | Differs **per type** — the type you choose determines how answers count |
 | **Flow** | 1. Choose a type → 2. Settings for that type → 3. Categories → 4. Questions → 5. Results |
 | **Comparing** | Results can be compared with an earlier questionnaire (baseline and follow-up measurement) |
+| **Resumable** | Only for this module type: players can stop and continue later (14 days by default) |
 | **Permissions** | Manager role (or higher), 2FA enabled |
 
 ---
@@ -43,6 +44,7 @@ lifecycle: active
 
 1. Open the **Control Panel** → **Campaigns** → [campaign] → [challenge] → **Add module** → **Questionnaire**.
 2. Fill in the general module settings — name, description, factor, skills, start and end screen — see TK-09, steps 4–7.
+   - Want players to be able to stop the questionnaire and finish it later? Switch on **Resumable** and fill in the **Maximum resume period** (1–365 days; leave it empty for 14 days). After that period, the player starts again.
 3. Choose the **questionnaire type**. The available types: **hypothesis**, **multiple_choice**, **bat**, **coping**, **zeven_domeinen**, **stress_test**, **riasec** (interest profile).
 4. As soon as you pick a type, the **settings and values that belong to that type** appear. Fill those in. Every type has its own set — which is exactly why doing your first one together with 4Growth is a good idea.
 5. Then follow the build flow in this order:
@@ -71,6 +73,7 @@ lifecycle: active
 - [ ] Type chosen deliberately and discussed with 4Growth or a subject-matter expert
 - [ ] Type-specific settings and values filled in
 - [ ] General module settings filled in (see TK-09)
+- [ ] Resumable deliberately switched on or off
 - [ ] Categories complete and correctly named
 - [ ] All questions linked to the right categories
 - [ ] Results/profiles written for every possible outcome
@@ -98,4 +101,4 @@ Go through the questionnaire several times in the player environment (menu → *
 
 ---
 
-*Basis: LearnStrike platform, as of April 2026 · the origin of the types and the type-dependent settings were described by the Product Owner on 30-08-2026; the scoring logic per type has not been recorded yet. Related cards: TK-09 (general module settings), TK-10 (quiz), TK-11 (survey).*
+*Basis: LearnStrike platform, as of April 2026 · the origin of the types and the type-dependent settings were described by the Product Owner on 30-08-2026; the scoring logic per type has not been recorded yet · the resumable setting added on 02-12-2026, verified by 4Growth. Related cards: TK-09 (general module settings), TK-10 (quiz), TK-11 (survey).*

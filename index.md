@@ -3,7 +3,7 @@ type: Index
 title: "Index LearnStrike kennisbank"
 description: "Eén regel per pagina: wat staat waar. Begin hier."
 tags: [index]
-timestamp: 2026-11-28
+timestamp: 2026-12-02
 lifecycle: active
 ---
 

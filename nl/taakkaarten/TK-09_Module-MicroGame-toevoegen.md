@@ -3,14 +3,14 @@ type: Runbook
 title: "TK-09 Module MicroGame toevoegen"
 description: "Zo voeg je een MicroGame-module toe aan een challenge en stel je de module-instellingen in — zonder technische kennis."
 tags: [taakkaart, content, nl]
-timestamp: 2026-11-28
+timestamp: 2026-12-02
 lifecycle: active
 ---
 
 # 🎯 Taakkaart TK-09 — Module MicroGame toevoegen
 
 > **Voor game managers.** Zo voeg je een MicroGame-module toe aan een challenge en stel je de module-instellingen in — zonder technische kennis.
-> **Status:** v1.1 · 28-11-2026 · onderdeel LearnStrike Kennisbank · taal: NL.
+> **Status:** v1.2 · 02-12-2026 · onderdeel LearnStrike Kennisbank · taal: NL.
 
 ---
 
@@ -41,7 +41,7 @@ lifecycle: active
    - **Factor** (score-factor): percentage van de basisscore van 10.000 punten, 0–500%. 100% = 10.000 punten, 200% = 20.000. Zo maak je zwaardere modules meer waard.
    - **Vaardigheden** (Skills): koppel één of meer vaardigheden — die voeden de skill-grafiek in het spelersprofiel.
    - **Herspeelbaar** (Replayable): speler mag opnieuw spelen om zijn score te verbeteren. Per module telt de hoogste score. Bij een quiz werkt "één keer spelen" net anders voor een afgebroken poging: zie TK-10.
-   - **Hervatbaar** (Resumable) + **Maximale hervattingsperiode** (1–365 dagen): speler mag later verder waar hij was gebleven.
+   - **Hervatbaar** zie je hier niet. Die instelling bestaat alleen bij een Questionnaire (TK-12).
 6. Richt het **beginscherm** en **eindscherm** in:
    - **Layout**: tekst **onder**, **links** of **rechts** van de afbeelding.
    - Per scherm: **titel**, **beschrijving** en **afbeelding**.
@@ -70,7 +70,7 @@ lifecycle: active
 - [ ] Naam + omschrijving in alle talen
 - [ ] Score-factor bewust ingesteld
 - [ ] Vaardigheden gekoppeld
-- [ ] Herspeelbaar/hervatbaar naar wens (incl. hervattingsperiode)
+- [ ] Herspeelbaar naar wens
 - [ ] Begin- en eindscherm: layout, titel, beschrijving, afbeelding
 - [ ] Eindscherm-knoplabel logisch geformuleerd
 - [ ] Module op de juiste plek in de challenge
@@ -83,4 +83,4 @@ Speel de module zelf door in de spelersomgeving (menu → **Bekijk app**) of via
 
 ---
 
-*Grondslag: LearnStrike-platform, stand april 2026 · de regel over gelijke talen aangevuld op 28-11-2026, vastgesteld door 4Growth in november 2026 in de live omgeving. Verwante kaarten: TK-07 (challenge), TK-10 (quiz), TK-11 (survey), TK-12 (questionnaire), TK-25 (tekst & video), Template Games-taakkaarten (game-inhoud).*
+*Grondslag: LearnStrike-platform, stand april 2026 · de regel over gelijke talen aangevuld op 28-11-2026, vastgesteld door 4Growth in november 2026 in de live omgeving · hervatbaar geschrapt uit de algemene instellingen op 02-12-2026: die instelling bestaat alleen bij een Questionnaire, nagegaan door 4Growth. Verwante kaarten: TK-07 (challenge), TK-10 (quiz), TK-11 (survey), TK-12 (questionnaire), TK-25 (tekst & video), Template Games-taakkaarten (game-inhoud).*

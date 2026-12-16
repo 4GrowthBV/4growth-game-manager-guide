@@ -3,14 +3,14 @@ type: Runbook
 title: "TK-12 Module Questionnaire toevoegen"
 description: "Zo zet je een questionnaire op: een vragenlijst die uitmondt in een profiel of resultaat per speler. Dit is het meest complexe moduletype — plan er tijd voor in."
 tags: [taakkaart, content, nl]
-timestamp: 2026-08-30
+timestamp: 2026-12-02
 lifecycle: active
 ---
 
 # 🎯 Taakkaart TK-12 — Module Questionnaire toevoegen
 
 > **Voor game managers.** Zo zet je een questionnaire op: een vragenlijst die uitmondt in een profiel of resultaat per speler. Dit is het meest complexe moduletype — plan er tijd voor in.
-> **Status:** v1.0 · 30-08-2026 · onderdeel LearnStrike Kennisbank · taal: NL.
+> **Status:** v1.1 · 02-12-2026 · onderdeel LearnStrike Kennisbank · taal: NL.
 
 ---
 
@@ -33,6 +33,7 @@ lifecycle: active
 | **Scoring** | Verschilt **per type** — de keuze van het type bepaalt hoe antwoorden meetellen |
 | **Flow** | 1. Type kiezen → 2. Instellingen van dat type → 3. Categorieën → 4. Vragen → 5. Resultaten |
 | **Vergelijken** | Kan resultaten vergelijken met een eerdere questionnaire (voor- en nameting) |
+| **Hervatbaar** | Alleen bij dit moduletype: spelers kunnen onderbreken en later verdergaan (standaard 14 dagen) |
 | **Rechten** | Rol Manager (of hoger), 2FA actief |
 
 ---
@@ -43,6 +44,7 @@ lifecycle: active
 
 1. Open het **Control Panel** → **Campagnes** → [campagne] → [challenge] → **Module toevoegen** → **Questionnaire**.
 2. Vul de algemene module-instellingen in — naam, omschrijving, score-factor, vaardigheden, begin-/eindscherm — zie TK-09, stap 4–7.
+   - Wil je dat spelers de vragenlijst kunnen onderbreken en later afmaken? Zet **Hervatbaar** aan en vul de **Maximale hervattingsperiode** in (1–365 dagen; leeg laten = 14 dagen). Na die periode begint de speler opnieuw.
 3. Kies het **Questionnaire type**. De beschikbare typen: **hypothesis**, **multiple_choice**, **bat**, **coping**, **zeven_domeinen**, **stress_test**, **riasec** (interesseprofiel).
 4. Zodra je een type hebt gekozen, verschijnen de **instellingen en waardes die bij dat type horen**. Vul die in. Elk type heeft een eigen set — vandaar dat de eerste keer samen met 4Growth verstandig is.
 5. Volg daarna de opbouw-flow in deze volgorde:
@@ -71,6 +73,7 @@ lifecycle: active
 - [ ] Type bewust gekozen en afgestemd met 4Growth of een inhoudsexpert
 - [ ] Type-specifieke instellingen en waardes ingevuld
 - [ ] Algemene module-instellingen ingevuld (zie TK-09)
+- [ ] Hervatbaar bewust aan- of uitgezet
 - [ ] Categorieën compleet en juist benoemd
 - [ ] Alle vragen gekoppeld aan de juiste categorieën
 - [ ] Resultaten/profielen voor élke mogelijke uitkomst geschreven
@@ -98,4 +101,4 @@ Doorloop de questionnaire meermaals in de spelersomgeving (menu → **Bekijk app
 
 ---
 
-*Grondslag: LearnStrike-platform, stand april 2026 · herkomst van de typen en de type-afhankelijke instellingen zijn beschreven door de Product Owner op 30-08-2026; de scoringslogica per type is nog niet vastgelegd. Verwante kaarten: TK-09 (algemene module-instellingen), TK-10 (quiz), TK-11 (survey).*
+*Grondslag: LearnStrike-platform, stand april 2026 · herkomst van de typen en de type-afhankelijke instellingen zijn beschreven door de Product Owner op 30-08-2026; de scoringslogica per type is nog niet vastgelegd · de instelling hervatbaar toegevoegd op 02-12-2026, nagegaan door 4Growth. Verwante kaarten: TK-09 (algemene module-instellingen), TK-10 (quiz), TK-11 (survey).*

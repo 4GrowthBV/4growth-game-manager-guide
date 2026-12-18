@@ -54,14 +54,14 @@ def setting(name):
 def get_token():
     token = setting("HIHAHO_TOKEN")
     if not token:
-        sys.exit("Geen HIHAHO_TOKEN gevonden. Zet je token als instelling op je eigen computer (zie SKILL.md).")
+        sys.exit("Geen HIHAHO_TOKEN gevonden. Stel je toegang in met het venster toegang-instellen.ps1 (zie TK-30).")
     return token
 
 
 def get_folder():
     folder = setting("HIHAHO_FOLDER")
     if not folder or not folder.isdigit():
-        sys.exit("Geen geldige HIHAHO_FOLDER gevonden. Zet het nummer van je eigen map als instelling (zie SKILL.md).")
+        sys.exit("Geen geldige HIHAHO_FOLDER gevonden. Stel je toegang in met het venster toegang-instellen.ps1 (zie TK-30).")
     return int(folder)
 
 

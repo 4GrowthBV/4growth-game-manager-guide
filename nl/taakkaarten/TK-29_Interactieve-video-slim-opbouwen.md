@@ -25,7 +25,7 @@ lifecycle: active
 | **Waar** | HiHaHo Studio → open de video → **Voeg interacties toe**. Rechts staat het paneel **hihaho AI Assistent**. Instellingen van de video via **Instellingen** |
 | **Wanneer inzetten** | Een uitlegvideo interactief maken, een video met keuzes en eigen feedbackfragmenten, een video zonder gesproken tekst |
 | **Twee routes** | Zelf bouwen in de Studio, of je AI-assistent laten voorbereiden met de skill [interactieve-video](../../skills/interactieve-video/SKILL.md) |
-| **Wat je assistent nodig heeft** | Om te lezen en te schrijven: een eigen toegang tot HiHaHo voor jouw map. Die regelt 4Growth |
+| **Wat je assistent nodig heeft** | Om te lezen en te schrijven: een eigen toegang tot HiHaHo voor jouw map. Die regelt 4Growth; instellen doe je met TK-30, in Claude Code |
 | **Wat altijd met de hand gaat** | De slaaggrens, het thema van de player, en het verbeteren van een ondertitel |
 
 ---

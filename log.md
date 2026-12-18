@@ -2,6 +2,14 @@
 
 Wat is wanneer gewijzigd. Nieuwste bovenaan.
 
+## 2026-12-18
+
+- Nieuw: TK-29 Interactieve video slim opbouwen in HiHaHo (met de hand en met AI), in het Nederlands en het Engels. Elke stap met een blok voor de Studio en een blok voor je AI-assistent.
+- Nieuw in `skills/`: interactieve-video, om met een AI-assistent een HiHaHo-video interactief te maken via de HiHaHo-API.
+- TK-26 (NL en EN): het thema hoort bij de map, verplaats een video daarom niet; verwijzing naar TK-29.
+- Begrippenlijst: blok HiHaHo met de labels uit de Studio en de namen uit de HiHaHo-API.
+- Index, wegwijzers, README en AGENTS.md bijgewerkt (TK-29, HiHaHo binnen de scope, regels voor toegang tot HiHaHo).
+
 ## 2026-12-02
 
 - Hervatbaar (Resumable) rechtgezet, in het Nederlands en het Engels. De instelling bestaat alleen bij een Questionnaire.

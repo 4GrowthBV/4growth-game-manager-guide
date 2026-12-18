@@ -3,18 +3,18 @@ type: Runbook
 title: "TK-26 Gamified video maken & beheren (HiHaHo)"
 description: "Zo maak je een interactieve video in HiHaHo, zet je hem in de juiste map en krijg je hem als module in LearnStrike."
 tags: [taakkaart, content, nl]
-timestamp: 2026-09-30
+timestamp: 2026-12-18
 lifecycle: active
 ---
 
 # 🎬 Taakkaart TK-26 — Gamified video maken & beheren (HiHaHo)
 
 > **Voor game managers.** Zo maak je een interactieve video in HiHaHo, zet je hem in de juiste map en krijg je hem als module in LearnStrike.
-> **Status:** v1.0 · 30-09-2026 · onderdeel LearnStrike Kennisbank · taal: NL.
+> **Status:** v1.1 · 18-12-2026 · onderdeel LearnStrike Kennisbank · taal: NL.
 
 ---
 
-**Twee systemen, één keten.** De video en alle interactie (vragen, knoppen, hoofdstukken) maak je in HiHaHo Studio. LearnStrike haalt de video daarna op en zet hem als module in een challenge. Hoe je die module toevoegt staat in TK-25; deze kaart gaat over alles daarvoor.
+**Twee systemen, één keten.** De video en alle interactie (vragen, knoppen, hoofdstukken) maak je in HiHaHo Studio. LearnStrike haalt de video daarna op en zet hem als module in een challenge. Hoe je die module toevoegt staat in TK-25; deze kaart gaat over alles daarvoor. Hoe je de interactie slim opbouwt, met de hand of met een AI-assistent, staat in TK-29.
 
 ---
 
@@ -27,6 +27,7 @@ lifecycle: active
 | **Wat je nodig hebt** | Een HiHaHo-account met toegang tot de map van je organisatie, een video (upload, YouTube of Vimeo) |
 | **Mappen** | Elke organisatie heeft een eigen map in HiHaHo. Alleen video's in een map die aan jouw organisatie is gekoppeld, verschijnen in LearnStrike |
 | **Synchronisatie** | LearnStrike haalt nieuwe video's automatisch op. Dat gebeurt niet direct: reken op enkele uren [nog te toetsen] |
+| **Thema** | De kleuren van de player (knoppen, vragen, playerbalk) horen bij het thema van de map, niet bij de video. Een ander thema? Dat regelt 4Growth |
 | **Rechten** | In HiHaHo: rol Gebruiker of Administrator in de map. In het Control Panel: rol Manager (of hoger) voor de module |
 
 ---
@@ -42,7 +43,7 @@ lifecycle: active
 
 3. Open **Mijn mappen**, kies de map van je organisatie en klik **+ Nieuwe interactieve video**. Maak de video altijd direct in de juiste map; staat hij ergens anders, verplaats hem dan eerst.
 4. Kies de bron: upload een bestand of koppel een YouTube- of Vimeo-video. Houd de video kort, 1 tot 3 minuten per onderwerp.
-5. Voeg de interactie toe: vragen, knoppen, een inhoudsopgave of een pauzescherm. De HiHaHo-tutorials onderaan deze kaart laten zien hoe.
+5. Voeg de interactie toe: vragen, knoppen, een inhoudsopgave of een pauzescherm. TK-29 beschrijft hoe, ook met de AI van HiHaHo en met je eigen AI-assistent. De HiHaHo-tutorials onderaan deze kaart laten zien hoe de knoppen werken.
 6. Stel het **eindscore-scherm** in bij de video-instellingen. HiHaHo bepaalt of de module in LearnStrike behaald is, op basis van de antwoorden in de video.
 7. Zet op het eindscherm een korte instructie dat de speler op **Volgende** moet klikken. Zonder die klik komt de score niet altijd in LearnStrike terecht [nog te toetsen].
 
@@ -60,6 +61,7 @@ lifecycle: active
 ## ⭐ Gouden regels & veelgemaakte fouten
 
 - **Video niet zichtbaar in LearnStrike?** Loop dit rijtje af: staat hij in de juiste map, is hij gepubliceerd (niet "Alleen ik"), is de map gekoppeld aan de organisatie, en heeft de synchronisatie al gelopen?
+- **Verplaats een video niet om een ander thema te krijgen.** De map bepaalt ook bij welke organisatie de video in LearnStrike verschijnt. Wil je een ander thema, vraag het dan aan 4Growth.
 - **Mapnamen kunnen verschillen.** LearnStrike toont soms een oudere mapnaam dan HiHaHo. Kijk bij twijfel naar het nummer van de map (externe ID).
 - **Test als speler.** Speel de video in de spelersomgeving tot het einde en kijk of je punten en de voltooiing terugziet.
 - **Tweetalig?** Zet alle tekst in beeld in de interactielaag van HiHaHo, niet in de video zelf. Dan maak je met een kopie en vertaalde teksten snel een tweede taalversie. HiHaHo kan ook ondertitels genereren.
@@ -109,4 +111,4 @@ Open de challenge in de spelersomgeving (menu → **Bekijk app**) en speel de vi
 
 ---
 
-*Grondslag: HiHaHo Studio en Control Panel, stand september 2026 · mapstructuur, uitnodigingen en koppeling bekeken door 4Growth op 30-09-2026; publicatie-instellingen uit de HiHaHo-kennisbank. Verwante kaarten: TK-25 (module Tekst & Video), TK-07 (challenge), TK-09 (algemene module-instellingen).*
+*Grondslag: HiHaHo Studio en Control Panel, stand september 2026 · mapstructuur, uitnodigingen en koppeling bekeken door 4Growth op 30-09-2026; publicatie-instellingen uit de HiHaHo-kennisbank. Thema per map nagelopen door 4Growth op 18-12-2026. Verwante kaarten: TK-29 (interactieve video slim opbouwen), TK-25 (module Tekst & Video), TK-07 (challenge), TK-09 (algemene module-instellingen).*

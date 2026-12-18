@@ -52,3 +52,23 @@ lifecycle: active
 | Take-aways / Handouts | Take aways / Handouts | Opgeslagen inzichten / downloads in profiel |
 | Schermvullend | Enable fullscreen mode | |
 | Winst bonus / Reactietijd / Daglimiet | Win bonus / Response time / Daily limit | Battle-instellingen |
+
+## HiHaHo (interactieve video)
+
+Labels uit de Nederlandse HiHaHo Studio, nagelopen op 18-12-2026. De Engelse labels zijn vertalingen [nog te toetsen]. De namen van deze begrippen in de openbare API van HiHaHo staan in de skill interactieve-video (`skills/interactieve-video/references/recepten.md`).
+
+| NL (Studio) | EN | Betekenis |
+|---|---|---|
+| Vraag (Meerkeuze / Multiple Response / Open) | Question (Multiple choice / Multiple response / Open) | Vraag in de video; de video pauzeert |
+| Pauzescherm | Pause screen | Scherm met tekst; de speler klikt verder |
+| Spring naar | Jump to | Springt onzichtbaar naar een ander moment zodra de video daar komt |
+| Inhoud / Inhoudsopgave | Contents / Table of contents | Menu met hoofdstukken |
+| Ingevouwen beginnen | Start collapsed | Inhoudsopgave start als knop |
+| Feedback inschakelen: Geen feedback / Feedback scherm / Directe feedback | Enable feedback: No feedback / Feedback screen / Direct feedback | Of en hoe HiHaHo feedback toont na een antwoord |
+| Actie bij correct / fout antwoord | Action on correct / wrong answer | Wat er na het antwoord gebeurt |
+| Spring naar specifieke tijd in video | Jump to a specific time in the video | Naar een fragment springen |
+| Percentage punten om te slagen | Percentage of points to pass | Slaaggrens van de video |
+| Rubriek | Rubric | Criterium waarop de AI een open antwoord beoordeelt |
+| Markeerkaart | Marker card | Kort effen beeld tussen fragmenten in een video die gemonteerd is om te vertakken |
+| Vertakken | Branching | Na een antwoord een ander fragment tonen voor goed en fout |
+| Thema | Theme | Kleuren van de player; hoort bij de map, niet bij de video |

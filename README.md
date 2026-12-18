@@ -22,7 +22,7 @@ De assistent hoort te antwoorden uit de kaarten en het kaartnummer te noemen (bi
 | `nl/basis/` | Platformoverzicht, rollen en rechten, begrippenlijst |
 | `nl/schrijven/` | Challenge-teksten schrijven |
 | `en/task-cards/` | 28 task cards and the guide, English |
-| `skills/` | Skills voor je AI-assistent (nu: microgame-maker, tekst-audit en veilig-bulkwerk) |
+| `skills/` | Skills voor je AI-assistent (nu: microgame-maker, tekst-audit, veilig-bulkwerk en interactieve-video) |
 | `index.md` | Eén regel per pagina |
 | `log.md` | Wat is wanneer gewijzigd |
 | `AGENTS.md` | Spelregels voor AI-assistenten |

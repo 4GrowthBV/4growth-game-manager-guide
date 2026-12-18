@@ -3,18 +3,18 @@ type: Runbook
 title: "TK-26 Create & manage a gamified video (HiHaHo)"
 description: "How to build an interactive video in HiHaHo, put it in the right folder and get it into LearnStrike as a module."
 tags: [task-card, content, en]
-timestamp: 2026-09-30
+timestamp: 2026-12-18
 lifecycle: active
 ---
 
 # 🎬 Task card TK-26 — Create & manage a gamified video (HiHaHo)
 
 > **For game managers.** How to build an interactive video in HiHaHo, put it in the right folder and get it into LearnStrike as a module.
-> **Status:** v1.0 · 30-09-2026 · part of the LearnStrike Knowledge Base · language: EN.
+> **Status:** v1.1 · 18-12-2026 · part of the LearnStrike Knowledge Base · language: EN.
 
 ---
 
-**Two systems, one chain.** You build the video and all its interaction (questions, buttons, chapters) in HiHaHo Studio. LearnStrike then picks the video up and you place it as a module in a challenge. Adding that module is covered in TK-25; this card covers everything before it.
+**Two systems, one chain.** You build the video and all its interaction (questions, buttons, chapters) in HiHaHo Studio. LearnStrike then picks the video up and you place it as a module in a challenge. Adding that module is covered in TK-25; this card covers everything before it. How to build the interaction smartly, by hand or with an AI assistant, is covered in TK-29.
 
 ---
 
@@ -27,6 +27,7 @@ lifecycle: active
 | **What you need** | A HiHaHo account with access to your organisation's folder, and a video (upload, YouTube or Vimeo) |
 | **Folders** | Every organisation has its own folder in HiHaHo. Only videos in a folder linked to your organisation show up in LearnStrike |
 | **Synchronisation** | LearnStrike fetches new videos automatically. It isn't instant: allow a few hours [still to verify] |
+| **Theme** | The player colours (buttons, questions, player bar) belong to the folder's theme, not to the video. Want a different theme? 4Growth arranges that |
 | **Permissions** | In HiHaHo: User or Administrator role on the folder. In the Control Panel: Manager role (or higher) for the module |
 
 ---
@@ -42,7 +43,7 @@ lifecycle: active
 
 3. Open **My folders**, choose your organisation's folder and click **+ New interactive video**. Always create the video in the right folder straight away; if it ends up elsewhere, move it first.
 4. Choose the source: upload a file or link a YouTube or Vimeo video. Keep it short, 1 to 3 minutes per topic.
-5. Add the interaction: questions, buttons, a table of contents or a pause screen. The HiHaHo tutorials at the bottom of this card show you how.
+5. Add the interaction: questions, buttons, a table of contents or a pause screen. TK-29 describes how, also with HiHaHo's AI and with your own AI assistant. The HiHaHo tutorials at the bottom of this card show how the buttons work.
 6. Set up the **end score screen** in the video settings. HiHaHo decides whether the module in LearnStrike is passed, based on the answers given in the video.
 7. Put a short instruction on the end screen telling the player to click **Next**. Without that click the score doesn't always reach LearnStrike [still to verify].
 
@@ -60,6 +61,7 @@ lifecycle: active
 ## ⭐ Golden rules & common mistakes
 
 - **Video not showing up in LearnStrike?** Run through this list: is it in the right folder, is it published (not "Only me"), is the folder linked to the organisation, and has the synchronisation run yet?
+- **Do not move a video to get a different theme.** The folder also decides for which organisation the video appears in LearnStrike. Want a different theme? Ask 4Growth.
 - **Folder names can differ.** LearnStrike sometimes shows an older folder name than HiHaHo does. When in doubt, go by the folder number (external ID).
 - **Test as a player.** Play the video to the end in the player environment and check that the points and completion show up.
 - **Two languages?** Put all on-screen text in HiHaHo's interaction layer, not in the video itself. Then a copy with translated texts gives you a second language version quickly. HiHaHo can also generate subtitles.
@@ -109,4 +111,4 @@ Open the challenge in the player environment (menu → **View app**) and play th
 
 ---
 
-*Basis: HiHaHo Studio and Control Panel, as of September 2026 · folder structure, invitations and link reviewed by 4Growth on 30-09-2026; publication settings from the HiHaHo knowledge base. Related cards: TK-25 (text & video modules), TK-07 (challenge), TK-09 (general module settings).*
+*Basis: HiHaHo Studio and Control Panel, as of September 2026 · folder structure, invitations and link reviewed by 4Growth on 30-09-2026; publication settings from the HiHaHo knowledge base. Theme per folder checked by 4Growth on 18-12-2026. Related cards: TK-29 (build smart interactive videos), TK-25 (text & video modules), TK-07 (challenge), TK-09 (general module settings).*

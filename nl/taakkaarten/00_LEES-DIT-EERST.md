@@ -41,7 +41,7 @@ Ben je nieuw in het Control Panel, loop dan deze vier door in deze volgorde. Daa
 3. **TK-06 — Campagne aanmaken & publiceren.** Het skelet van elk leertraject.
 4. **TK-07 — Challenge toevoegen & aanpassen.** De hoofdstukken binnen een campagne.
 
-Daarna heb je een campagne met een challenge, en kun je er modules in hangen: TK-09 (microgame), TK-10 (quiz), TK-11 (survey), TK-12 (questionnaire) en TK-25 (tekst en video). Wil je een interactieve video gebruiken, maak die dan eerst in HiHaHo met TK-26.
+Daarna heb je een campagne met een challenge, en kun je er modules in hangen: TK-09 (microgame), TK-10 (quiz), TK-11 (survey), TK-12 (questionnaire) en TK-25 (tekst en video). Wil je een interactieve video gebruiken, maak die dan eerst in HiHaHo met TK-26, en bouw de interactie met TK-29.
 
 Ga je live, test dan eerst als speler met TK-28: met een gewoon speleraccount, niet met een account met een beheerrol.
 
@@ -55,7 +55,7 @@ TK-01 gebruiker toevoegen & beheren · TK-02 gebruikers importeren · TK-03 gebr
 
 ### Content
 
-TK-06 campagne aanmaken & publiceren · TK-07 challenge toevoegen & aanpassen · TK-08 campagne dupliceren of kopiëren · TK-09 module MicroGame · TK-10 module Quiz · TK-11 module Survey · TK-12 module Questionnaire · TK-25 module Tekst & Video · TK-26 gamified video maken & beheren (HiHaHo)
+TK-06 campagne aanmaken & publiceren · TK-07 challenge toevoegen & aanpassen · TK-08 campagne dupliceren of kopiëren · TK-09 module MicroGame · TK-10 module Quiz · TK-11 module Survey · TK-12 module Questionnaire · TK-25 module Tekst & Video · TK-26 gamified video maken & beheren (HiHaHo) · TK-29 interactieve video slim opbouwen (HiHaHo)
 
 ### Spelvormen en activatie
 

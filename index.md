@@ -54,6 +54,7 @@ Eén regel per pagina. Zoek hier eerst de juiste kaart en open die daarna. / One
 | [TK-26 Gamified video maken & beheren (HiHaHo)](nl/taakkaarten/TK-26_Gamified-video-maken-en-beheren.md) | Zo maak je een interactieve video in HiHaHo, zet je hem in de juiste map en krijg je hem als module in LearnStrike. |
 | [TK-27 Organisatie onder een reseller aanmaken & nalopen](nl/taakkaarten/TK-27_Organisatie-onder-reseller-aanmaken-en-nalopen.md) | Zo maak je als reseller een nieuwe organisatie aan met een kopie van je campagnes, en loop je na wat niet vanzelf meekomt. |
 | [TK-28 Testen als speler vóór livegang](nl/taakkaarten/TK-28_Testen-als-speler.md) | Zo test je een campagne of toernooi zoals een speler het meemaakt: met een speleraccount, in browser en app, en met vier vaste randgevallen. |
+| [TK-29 Interactieve video slim opbouwen in HiHaHo](nl/taakkaarten/TK-29_Interactieve-video-slim-opbouwen.md) | Zo bouw je de interactie in een HiHaHo-video: AI laten voorzetten, video zonder spraak, vertakken met knippen, opmaak, slaaggrens en testen. Met de hand of met je AI-assistent. |
 
 ### Schrijven
 
@@ -101,6 +102,7 @@ Eén regel per pagina. Zoek hier eerst de juiste kaart en open die daarna. / One
 | [TK-26 Create & manage a gamified video (HiHaHo)](en/task-cards/TK-26_Create-and-manage-a-gamified-video.md) | How to build an interactive video in HiHaHo, put it in the right folder and get it into LearnStrike as a module. |
 | [TK-27 Create & check an organisation under a reseller](en/task-cards/TK-27_Create-and-check-an-organisation-under-a-reseller.md) | How to create a new organisation as a reseller with a copy of your campaigns, and check what does not come along by itself. |
 | [TK-28 Test as a player before go-live](en/task-cards/TK-28_Test-as-a-player.md) | How to test a campaign or tournament the way a player experiences it: with a player account, in the browser and the app, and with four fixed edge cases. |
+| [TK-29 Build smart interactive videos in HiHaHo](en/task-cards/TK-29_Build-smart-interactive-videos.md) | How to build the interaction in a HiHaHo video: let AI prepare it, videos without speech, branching on cuts, layout, pass mark and testing. By hand or with your AI assistant. |
 
 ## Skills
 
@@ -108,4 +110,5 @@ Eén regel per pagina. Zoek hier eerst de juiste kaart en open die daarna. / One
 |---|---|
 | [microgame-maker](skills/microgame-maker/SKILL.md) | Van leerdoel en bronmateriaal naar een speelklaar contentpakket (ZIP) voor een LearnStrike template game. |
 | [tekst-audit](skills/tekst-audit/SKILL.md) | Alle teksten van een campagne of omgeving nalopen op leeg, dubbel, invultekst, oud jaartal en verkeerd onderwerp. Alleen lezen. / Read-only text audit of a campaign or environment. |
+| [interactieve-video](skills/interactieve-video/SKILL.md) | Een HiHaHo-video interactief maken met je AI-assistent: lezen, voorstel, akkoord, plaatsen via de HiHaHo-API, teruglezen en testen. Met recepten en een script. / Make a HiHaHo video interactive with your AI assistant via the HiHaHo API. |
 | [veilig-bulkwerk](skills/veilig-bulkwerk/SKILL.md) | Veel tegelijk wijzigen in het Control Panel met vaste remmen: naamcheck, proef, back-up en teruglezen. Ook voor het opschonen van quizvragen. / Safe bulk changes in the Control Panel with fixed brakes. |

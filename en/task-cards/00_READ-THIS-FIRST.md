@@ -41,7 +41,7 @@ New to the Control Panel? Work through these four in this order. After that you 
 3. **TK-06 — Create and publish a campaign.** The backbone of every learning journey.
 4. **TK-07 — Add and edit a challenge.** The chapters inside a campaign.
 
-After that you have a campaign with a challenge, and you can add modules to it: TK-09 (micro game), TK-10 (quiz), TK-11 (survey), TK-12 (questionnaire) and TK-25 (text and video). Want to use an interactive video? Build it in HiHaHo first with TK-26, and build the interaction with TK-29.
+After that you have a campaign with a challenge, and you can add modules to it: TK-09 (micro game), TK-10 (quiz), TK-11 (survey), TK-12 (questionnaire) and TK-25 (text and video). Want to use an interactive video? Build it in HiHaHo first with TK-26, and build the interaction with TK-29. Want your AI assistant to help build it? Set up its access first with TK-30.
 
 Going live? Test as a player first with TK-28: with an ordinary player account, not with an account that has a management role.
 
@@ -55,7 +55,7 @@ TK-01 add and manage users · TK-02 import users · TK-03 invite users · TK-04 
 
 **Content**
 
-TK-06 create and publish a campaign · TK-07 add and edit a challenge · TK-08 duplicate or copy a campaign · TK-09 MicroGame module · TK-10 Quiz module · TK-11 Survey module · TK-12 Questionnaire module · TK-25 Text and Video modules · TK-26 create and manage a gamified video (HiHaHo) · TK-29 build smart interactive videos (HiHaHo)
+TK-06 create and publish a campaign · TK-07 add and edit a challenge · TK-08 duplicate or copy a campaign · TK-09 MicroGame module · TK-10 Quiz module · TK-11 Survey module · TK-12 Questionnaire module · TK-25 Text and Video modules · TK-26 create and manage a gamified video (HiHaHo) · TK-29 build smart interactive videos (HiHaHo) · TK-30 set up HiHaHo access for your AI assistant
 
 **Game formats and activation**
 

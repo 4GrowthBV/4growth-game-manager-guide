@@ -4,6 +4,11 @@ Wat is wanneer gewijzigd. Nieuwste bovenaan.
 
 ## 2026-12-18
 
+- Nieuw: TK-30 HiHaHo-toegang voor je AI-assistent instellen, in het Nederlands en het Engels: wat een token is, wat het betekent voor je inloggen, en instellen in drie stappen in Claude Code. Getest op Windows, niet op Mac; in Claude Cowork werkt schrijven niet.
+- Nieuw in `skills/interactieve-video/scripts/`: toegang-instellen.ps1, een venster waarin de game manager token en mapnummer plakt; het test de toegang en slaat pas op als die werkt.
+- Skill interactieve-video: toegang instellen met het venster, alleen vanaf de eigen computer, wat te doen als het token in de chat staat.
+- TK-29 (NL en EN), index, wegwijzers en AGENTS.md verwijzen naar TK-30.
+
 - Nieuw: TK-29 Interactieve video slim opbouwen in HiHaHo (met de hand en met AI), in het Nederlands en het Engels. Elke stap met een blok voor de Studio en een blok voor je AI-assistent.
 - Nieuw in `skills/`: interactieve-video, om met een AI-assistent een HiHaHo-video interactief te maken via de HiHaHo-API.
 - TK-26 (NL en EN): het thema hoort bij de map, verplaats een video daarom niet; verwijzing naar TK-29.

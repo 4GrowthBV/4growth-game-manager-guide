@@ -27,7 +27,7 @@ lifecycle: active
 | **Where** | HiHaHo Studio → open the video → **Add interactions** (Voeg interacties toe). On the right is the **hihaho AI Assistant** panel. Video settings via **Settings** |
 | **When to use** | Making an explainer video interactive, a video with choices and its own feedback fragments, a video without speech |
 | **Two routes** | Build it yourself in the Studio, or let your AI assistant prepare it with the skill [interactieve-video](../../skills/interactieve-video/SKILL.md) |
-| **What your assistant needs** | To read and write: its own access to HiHaHo for your folder. 4Growth arranges that |
+| **What your assistant needs** | To read and write: its own access to HiHaHo for your folder. 4Growth arranges that; you set it up with TK-30, in Claude Code |
 | **Always by hand** | The pass mark, the player theme, and correcting a subtitle |
 
 ---
